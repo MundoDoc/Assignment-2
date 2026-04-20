@@ -1,0 +1,105 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #eee;
+}
+
+#canvas {
+    display: block;
+}
+
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 10px;
+    background: rgba(30, 30, 30, 0.9);
+    backdrop-filter: blur(6px);
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+    z-index: 10;
+}
+
+
+
+button {
+    padding: 6px 14px;
+    border: none;
+    background: #ff4d4d;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+
+.nav:hover{
+   cursor: pointer;
+}
+
+
+button:hover {
+   background: #cc0000;
+}
+
+
+.colr {
+   height: 35px;
+   width: 35px;
+   background-color: blue;
+   border-radius: 50%;
+   border: 3px solid white;
+   transition: transform .5s;
+}
+
+
+.colr:hover{
+    transform: scale(1.2);
+}
+
+.colr:nth-child(1) {
+    background-color: white;
+    border: 2px solid #999;
+}
+
+.colr:nth-child(2) {
+    background-color: black;
+}
+
+.colr:nth-child(3) {
+    background-color: red;
+}
+
+.colr:nth-child(4) {
+    background-color: yellow;
+}
+
+.colr:nth-child(5) {
+    background-color: blue;
+}
+
+.colr:nth-child(6) {
+    background-color: green;
+}
+
+.colr:nth-child(7) {
+    background-color: orange;
+}
+
+.colr:nth-child(8) {
+    background-color: purple;
+}
